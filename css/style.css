@@ -1,52 +1,119 @@
 *{
-    background-color: rgba(250, 235, 215, 0.856);
+    background-color: rgb(127, 133, 95);
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
-form{
+header{
     display: flex;
-    width: 30vw;
-    gap: 1rem;
-    flex-direction: column;
-    margin-left: 1vw;
-    
+    height: 10vh;
+    background-color: rgb(133, 144, 74);
 }
 
-div input[type="submit"]
-{
-    background-color: rgba(103, 113, 216, 0.214);
-    
-}
-
-.div_submit{
-    width: 100%; /* Si on veut forcer un élément pourqu'il revient à la ligne, 0on lui donne une propriété whidth:100%; */
+nav{
+    width: 100%;
     display: flex;
-    justify-content: flex-start;
-
+    background-color: rgb(159, 165, 124);
 }
 
-input{
-    field-sizing: content; /* adapte le tableaux pourque le texte du tableau*/
-}
-
-.sectionFoot{
-    display: flex;
-    justify-content: flex-start;
-    
-}
-
-form div{
-    margin: 1vh;
-    
-}
-
-a{
+nav a{
     text-decoration: none;
-    color: rgb(12, 42, 234);
+    background-color: transparent;
+
+}
+
+ul{
+    width: 100%;
+    list-style-type: none;
+    display: flex;
+    gap: 3rem;
+    justify-content: space-evenly;
+}
+
+ul, li{
+    background-color: transparent;
+
+}
+form{
+    margin-top: 4vh;
+    width: 30vw;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 1vh;
+    margin-left: 3vw;
+}
+
+
+
+form input[type="text" ]{
+    border: 0.16rem solid rgb(78, 70, 70);
+    width: 15vw;
+    border-radius: 0.41rem;
+
+}
+
+form input[type="email" ]{
+    border: 0.16rem solid rgb(78, 70, 70);
+    width: 15vw;
+    border-radius: 0.41rem;
     
 }
 
-.sectionLien{
-    margin-top: 15vh;
-    display: flex;
+form input[type="email" ]:hover{
+    border: 0.2rem double darkblue;
+    
+}
 
+form input[type="number" ]{
+    border: 0.16rem solid rgb(78, 70, 70);
+    width: 15vw;
+    border-radius: 0.41rem;
+}
+
+form input[type="number" ]:focus{
+    background-color: rgba(111, 134, 155, 0.541);
+}
+
+form input[type="tel" ]{
+    border: 0.16rem solid rgb(78, 70, 70);
+    border-radius: 0.41rem;
+    width: 15vw;
+
+}
+
+form input[type="tel" ]:focus{
+    background-color: rgba(111, 134, 155, 0.541);
+}
+
+form input[type="radio"]:checked {
+    accent-color: rgb(90, 110, 92);
+}
+
+form input:required{
+    border: 0.199rem solid rgb(51, 49, 33);
+}
+
+section{
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+}
+
+
+#age, #nom, #div_autre, #email, #telephone, #carteBancaire, #submit{
+    margin-bottom: 1.5rem;
+}
+
+.div_activite{
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+    gap: 0.7rem;
+
+    margin-bottom: 1.5rem;
+}
+
+textarea{
+    color: rgba(0, 0, 0, 0.597);
+    font-family: Arial, Helvetica, sans-serif;
 }
