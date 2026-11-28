@@ -379,7 +379,8 @@
     }
 
     textarea{
-        width: 40vw;
+        margin-top: 1vh;
+        width: 50vw;
         color: rgba(0, 0, 0, 0.597);
         font-family: Arial, Helvetica, sans-serif;
     }
