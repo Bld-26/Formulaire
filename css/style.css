@@ -291,9 +291,99 @@
         background-color: rgb(139, 150, 130);
     }
 
-    nav{display: none;
+    nav{
+        display: none;
+    }
+
+    ul{
+        list-style-type: none;
+    }
+
+    a{
+        text-decoration: none;
+    }
+
+    details{
+        margin-bottom: 3vh;
+    }
+
+    form{
+        width: 30vw;
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        gap: 1vh;
+        margin-left: 2vw;
+    }
+
+
+
+    form input[type="text" ]{
+        border: 0.16rem solid rgb(78, 70, 70);
+        width: 15vw;
+        border-radius: 0.41rem;
 
     }
+
+    form input[type="email" ]{
+        border: 0.16rem solid rgb(78, 70, 70);
+        width: 15vw;
+        border-radius: 0.41rem;
+        
+    }
+
+
+    form input[type="number" ]{
+        border: 0.16rem solid rgb(78, 70, 70);
+        width: 15vw;
+        border-radius: 0.41rem;
+    }
+
+    form input[type="number" ]:focus{
+        background-color: rgba(111, 134, 155, 0.541);
+    }
+
+    form input[type="tel" ]{
+        border: 0.16rem solid rgb(78, 70, 70);
+        border-radius: 0.41rem;
+        width: 15vw;
+
+    }
+
+    form input[type="tel" ]:focus{
+        background-color: rgba(111, 134, 155, 0.541);
+    }
+
+    form input:required{
+        border: 0.199rem solid rgb(74, 47, 12);
+    }
+
+    section{
+        color: black;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size: 1rem;
+    }
+
+
+    #age, #nom, #div_autre, #email, #telephone, #carteBancaire, #submit{
+        margin-bottom: 1.5rem;
+    }
+
+    .div_activite{
+        display: flex;
+        flex-direction: column;
+        justify-content: baseline;
+        gap: 0.7rem;
+
+        margin-bottom: 1.5rem;
+    }
+
+    textarea{
+        width: 40vw;
+        color: rgba(0, 0, 0, 0.597);
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    
 }
 
 
