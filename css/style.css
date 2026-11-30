@@ -1,4 +1,8 @@
 
+*{
+    box-sizing: border-box;
+}
+
 /* Ordinateur */
 @media (min-width: 901px) {
     *{
@@ -288,8 +292,7 @@
 /* Téléphone */
 @media (max-width: 600px) {
     *{
-        background-color: rgb(139, 150, 130);
-        box-sizing: border-box;
+        background-color: rgb(163, 196, 136);
 
     }
 
@@ -329,7 +332,7 @@
 
     form input[type="email" ]{
         border: 0.16rem solid rgb(78, 70, 70);
-        width: 90vw;
+        width: 100%;
         border-radius: 0.41rem;
         
     }
@@ -337,7 +340,7 @@
 
     form input[type="number" ]{
         border: 0.16rem solid rgb(78, 70, 70);
-        width: 90vw;
+        width: 100%vw;
         border-radius: 0.41rem;
     }
 
@@ -348,7 +351,7 @@
     form input[type="tel" ]{
         border: 0.16rem solid rgb(78, 70, 70);
         border-radius: 0.41rem;
-        width: 90vw;
+        width: 100%;
 
     }
 
@@ -361,7 +364,14 @@
     }
 
     input{
-        width: 90vw;
+        width: 100%;
+    }
+
+    .div_submit{
+        display: block;
+        text-align: center;
+        margin: 0 auto;
+        width: 100%;
     }
 
     section{
@@ -386,7 +396,7 @@
 
     textarea{
         margin-top: 1vh;
-        width: 90vw;
+        width: 100%;
         color: rgba(0, 0, 0, 0.597);
         font-family: Arial, Helvetica, sans-serif;
     }
